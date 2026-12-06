@@ -31,7 +31,7 @@
     "linkinator": "^8.0.2",
     "markdownlint-cli2": "^0.24.2",
     "rimraf": "^6.1.4",
-    "sharp": "^0.35.5",
+    "sharp": "^0.35.6",
     "vitepress": "^1.6.4"
   },
   "overrides": {
